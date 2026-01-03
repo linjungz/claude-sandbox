@@ -1,0 +1,14 @@
+{
+  "name": "claude-sandbox",
+  "version": "1.0.0",
+  "description": "Hello World TypeScript Web App",
+  "main": "main.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "serve": "python3 -m http.server 8000"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}
